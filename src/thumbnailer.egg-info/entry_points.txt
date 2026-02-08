@@ -1,0 +1,2 @@
+[console_scripts]
+th = th.cli:main
